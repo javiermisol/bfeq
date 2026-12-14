@@ -1,8 +1,8 @@
 # Banned from Equestria
-Banned from EquestriaDaily · Alpha 1.5
 
 ![Screenshot](https://raw.githubusercontent.com/javiermisol/bfeq/refs/heads/main/promo.png)
 
+Banned from EquestriaDaily · Alpha 1.5
 Version para GNU Linux/Ubunntu/Debian/LinuxMint/Derivados.
 
 # [ENG] 

@@ -11,4 +11,4 @@ Version para GNU Linux/Ubunntu/Debian/LinuxMint/Derivados.</br>
 # [ESP] 
 - Banned From Equestria (Daily) es un juego de sexo y clop point-and-click creado por Pokehidden. Los aspectos point-and-click del juego están en perspectiva 2D en primera persona; sin embargo, las escenas cinemáticas y minijuegos están en perspectiva en tercera persona. La última y última versión del juego es la alpha 1.5, lanzada el 21 de agosto de 2015. A todos los efectos, es un juego sexual. 
 
-# Se requiere tener instalado Ruffle.
+# Se requiere tener instalado [Ruffle](https://github.com/javiermisol/ruffle).

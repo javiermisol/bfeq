@@ -2,8 +2,8 @@
 
 ![Screenshot](https://raw.githubusercontent.com/javiermisol/bfeq/refs/heads/main/promo.png)
 
-Banned from EquestriaDaily · Alpha 1.5
-Version para GNU Linux/Ubunntu/Debian/LinuxMint/Derivados.
+Banned from EquestriaDaily · Alpha 1.5</br>
+Version para GNU Linux/Ubunntu/Debian/LinuxMint/Derivados.</br>
 
 # [ENG] 
 - Banned From Equestria (Daily) is a point-and-click sex/clop game created by Pokehidden. The point-and-click aspects of the game are in a 2-D first-Person perspective; however, the cut-scenes and mini-games are in a third-person perspective. The latest and final[1] version of the game is alpha 1.5, released on August 21, 2015. For all intents and purposes, it is a sex game.

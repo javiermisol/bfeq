@@ -1,0 +1,50 @@
+[DEBREATE-0.8-dev9]
+<<CTRL>>
+Package: BannedfromEquestria
+Version: 1.5a
+Maintainer: Pokehidden <Pokehidden@pokehidden.net>
+Section: games
+Homepage: https://pokehidden.archive.hexstream.net
+Architecture: amd64
+Priority: optional
+Depends: ruffle
+Description: Banned From Equestria (Daily) 1.5
+ [ENG]
+ Banned From Equestria (Daily) is a point-and-click sex/clop game created by Pokehidden. The point-and-click aspects of the game are in a 2-D first-Person perspective; however, the cut-scenes and mini-games are in a third-person perspective. The latest and final[1] version of the game is alpha 1.5, released on August 21, 2015. For all intents and purposes, it is a sex game.
+ .
+ .
+ [ESP]
+ Banned From Equestria (Daily) es un juego de sexo y clop point-and-click creado por Pokehidden. Los aspectos point-and-click del juego están en perspectiva 2D en primera persona; sin embargo, las escenas cinemáticas y minijuegos están en perspectiva en tercera persona. La última y última versión del juego es la alpha 1.5, lanzada el 21 de agosto de 2015. A todos los efectos, es un juego sexual.
+<</CTRL>>
+<<FILES>>
+1
+/media/jefedesala/Orico-1/Programación/Apps/LX/Games/bfeq/1.5b_amd64/usr/share/applications/Banned_From_Equestria_(Daily)_1.5.desktop* -> Banned_From_Equestria_(Daily)_1.5.desktop -> /usr/share/applications
+/media/jefedesala/Orico-1/Programación/Apps/LX/Games/bfeq/1.5b_amd64/usr/share/applications/Banned_From_Equestria_(Diario)_1.5.desktop* -> Banned_From_Equestria_(Diario)_1.5.desktop -> /usr/share/applications
+/media/jefedesala/Orico-1/Programación/Apps/LX/Games/bfeq/1.5b_amd64/usr/share/games/BannedfromEquestria/BannedfromEquestriaENG.swf* -> BannedfromEquestriaENG.swf -> /usr/share/games/BannedfromEquestria
+/media/jefedesala/Orico-1/Programación/Apps/LX/Games/bfeq/1.5b_amd64/usr/share/games/BannedfromEquestria/BannedfromEquestriaESP.swf* -> BannedfromEquestriaESP.swf -> /usr/share/games/BannedfromEquestria
+/media/jefedesala/Orico-1/Programación/Apps/LX/Games/bfeq/1.5b_amd64/usr/share/pixmaps/bfeq.png* -> bfeq.png -> /usr/share/pixmaps
+<</FILES>>
+<<SCRIPTS>>
+<<PREINST>>
+0
+<</PREINST>>
+<<POSTINST>>
+0
+<</POSTINST>>
+<<PRERM>>
+0
+<</PRERM>>
+<<POSTRM>>
+0
+<</POSTRM>>
+<</SCRIPTS>>
+<<CHANGELOG>>
+<<DEST>>DEFAULT<</DEST>>
+
+<</CHANGELOG>>
+<<COPYRIGHT>>
+None
+<</COPYRIGHT>>
+<<MENU>>
+0
+<</MENU>>

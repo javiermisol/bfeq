@@ -1,0 +1,14 @@
+[Desktop Entry]
+Name=Banned From Equestria (Diario) 1.5
+Name[es_ES]=Banned From Equestria (Diario) 1.5
+Version=1.0
+Exec=ruffle /usr/share/games/BannedfromEquestria/BannedfromEquestriaESP.swf
+Comment=Banned From Equestria (Daily) is a point-and-click sex/clop game created by Pokehidden.
+comment[es_ES]=Banned From Equestria (Daily) es un juego de sexo/clop point-and-click creado por Pokehidden.
+Icon=/usr/share/pixmaps/bfeq.png
+Type=Application
+Terminal=false
+StartupNotify=true
+Encoding=UTF-8
+Categories=Game;
+
